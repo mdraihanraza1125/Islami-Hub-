@@ -1,9 +1,3 @@
 {
-  "/hadeeth/page": "app/hadeeth/page.js",
-  "/fiqah/page": "app/fiqah/page.js",
-  "/aqeedah/page": "app/aqeedah/page.js",
-  "/fazail/page": "app/fazail/page.js",
-  "/quran/page": "app/quran/page.js",
-  "/page": "app/page.js",
-  "/about/page": "app/about/page.js"
+  "/page": "app/page.js"
 }
