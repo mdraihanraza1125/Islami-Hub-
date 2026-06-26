@@ -1,0 +1,25 @@
+kind = "web"
+previewPath = "/"
+title = "Islami Hub"
+version = "1.0.0"
+id = "artifacts/islami-hub"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19574
+
+[services.development]
+run = "pnpm --filter @workspace/islami-hub run dev"
+
+[services.production]
+serve = "static"
+publicDir = "artifacts/islami-hub/.next/static"
+
+[services.env]
+PORT = "19574"
